@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 129 125" role="img" aria-hidden="true">
+  <defs>
+    <clipPath id="domeB">
+      <path d="M1 124V66C1 30 28 2 64.5 2S128 30 128 66v58Z"/>
+    </clipPath>
+  </defs>
+  <path d="M1 124V66C1 30 28 2 64.5 2S128 30 128 66v58Z" fill="#e4e4e4"/>
+  <g clip-path="url(#domeB)" stroke="#a7a7a7" stroke-width="6.5" stroke-linecap="round">
+    <path d="M14 25h22"/>
+    <path d="M48 27h30"/>
+    <path d="M90 23h18"/>
+    <path d="M2 42h14"/>
+    <path d="M24 44h26"/>
+    <path d="M60 41h22"/>
+    <path d="M92 45h18"/>
+    <path d="M12 61h26"/>
+    <path d="M48 59h14"/>
+    <path d="M70 62h28"/>
+    <path d="M4 78h18"/>
+    <path d="M30 80h20"/>
+    <path d="M58 77h34"/>
+    <path d="M100 80h16"/>
+    <path d="M12 96h30"/>
+    <path d="M52 98h18"/>
+    <path d="M78 95h22"/>
+    <path d="M20 113h22"/>
+    <path d="M52 115h16"/>
+    <path d="M76 112h26"/>
+  </g>
+</svg>

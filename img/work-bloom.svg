@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 314" role="img" aria-label="Иллюстрация к книге">
+  <rect width="315" height="314" fill="#ffe3a2"/>
+  <defs>
+    <g id="bloom">
+      <circle cx="0" cy="-24" r="14"/><circle cx="17" cy="-17" r="14"/>
+      <circle cx="24" cy="0" r="14"/><circle cx="17" cy="17" r="14"/>
+      <circle cx="0" cy="24" r="14"/><circle cx="-17" cy="17" r="14"/>
+      <circle cx="-24" cy="0" r="14"/><circle cx="-17" cy="-17" r="14"/>
+      <circle cx="0" cy="0" r="24"/>
+    </g>
+  </defs>
+  <g fill="#fdfaf1">
+    <use href="#bloom" transform="translate(78 157)"/>
+    <use href="#bloom" transform="translate(157 157)"/>
+    <use href="#bloom" transform="translate(236 157)"/>
+  </g>
+</svg>

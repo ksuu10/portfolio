@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 129 125" role="img" aria-hidden="true">
+  <defs>
+    <clipPath id="domeA">
+      <path d="M1 124V66C1 30 28 2 64.5 2S128 30 128 66v58Z"/>
+    </clipPath>
+  </defs>
+  <path d="M1 124V66C1 30 28 2 64.5 2S128 30 128 66v58Z" fill="#e4e4e4"/>
+  <g clip-path="url(#domeA)" fill="none" stroke="#a7a7a7" stroke-width="6.5" stroke-linecap="round">
+    <path d="M-8 27c10-5 20 3 31-1s22-5 34 0 23 4 34-2 23-2 34 2"/>
+    <path d="M-8 45c11-4 21 3 32 0s22-4 33 1 24 3 35-3 22-1 33 3"/>
+    <path d="M-8 63c10-4 21 4 32 0s22-5 33 0 24 5 35-2 22-2 33 3"/>
+    <path d="M-8 81c11-5 21 3 32-1s22-4 33 1 24 4 35-3 22-1 33 3"/>
+    <path d="M-8 99c10-4 20 4 31 0s22-5 34 0 23 4 34-2 23-2 34 2"/>
+    <path d="M-8 117c11-4 21 3 32 0s22-4 33 1"/>
+  </g>
+</svg>

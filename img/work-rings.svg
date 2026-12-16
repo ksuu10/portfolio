@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 314" role="img" aria-label="Ребрендинг библиотеки">
+  <rect width="315" height="314" fill="#fbe4ee"/>
+  <defs>
+    <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <g filter="url(#soft)">
+    <circle cx="157" cy="157" r="150" fill="#7fd6a1"/>
+    <circle cx="157" cy="157" r="112" fill="#78a6ef"/>
+    <circle cx="157" cy="157" r="78" fill="#f4a9c2"/>
+    <circle cx="157" cy="157" r="44" fill="#f8d06a"/>
+  </g>
+</svg>
